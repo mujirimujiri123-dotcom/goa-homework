@@ -1,0 +1,81 @@
+<!--5) შექმენით ანალოგიური სარეგისტრაციო ფორმა: (ჩამოსაშლელ მეინუში უნდა იყოს ყველა option რომელიც ჩანს სურათზე)-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Application Form</h1>
+    <form>
+        <label for="name">first name:</label>
+        <input type="text" name="name" required>
+        <label for="last name">last name:</label>
+        <input type="text" name="last name" required>
+        <br>
+        <label for="data">date of birth:</label>
+        <input type="date" name="data" required>
+        <label for="age">age:</label>
+        <input type="number" name="age" required>
+        <br>
+        <label>gender:</label>
+        <select name="male">
+            
+            <option value="male">male</option>
+            <option value="female">female</option>
+            <option value="other">other</option>
+        </select>
+        <label for="email">email address:</label>
+        <input type="email" name="email" required>
+        <br>
+        <br>
+        <label>position Applying For:</label>
+        <select name="Mid-level">
+            <option value="junior developer">junior developer</option>
+            <option value="Mid-level">Mid-level developer</option>
+            <option value="senior">senior developer</option>
+        </select>
+        <br>
+        <br>
+        <label>Years of Experience:</label>
+        <select name="0-1">
+            <option value="0-1">0-1 years</option>
+            <option value="1-3">1-3 years</option>
+            <option value="3-5">3-5 years</option>
+            <option value="5+">5+ years</option>
+        </select>
+        <br>
+        <br>
+
+        <label>Preferred programing Language</label>
+        <select name="C#">
+            <option value="C#">C#</option>
+            <option value="java">java</option>
+            <option value="js">javascript</option>
+            <option value="python">python</option>
+
+        </select>
+        <br>
+        <br>
+
+        <label>Preferred Job Location:</label>
+        <select name="Remote">
+            <option value="Remote">Remote</option>
+            <option value="New York">New york</option>
+            <option value="san Francisko">san Francisko</option>
+            <option value="london">london</option>
+        </select>
+        <br>
+        <label>password</label>
+        <input type="password" name="password" required>
+        <label for="confirm">confirm password</label>
+        <input type="password" name="confirm">
+        <br>
+        <input type="submit" name="submit">
+        <input type="reset" name="reset">
+
+    </form>
+</body>
+</html>

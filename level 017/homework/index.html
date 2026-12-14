@@ -1,0 +1,82 @@
+<!--2) ახსენით დეტალურად, რა არის HTML ფორმაში 'required' ატრიბუტი, რისთვის გამოიყენება და რა მოხდება, თუ მომხმარებელი ამ ატრიბუტის მქონე Input-ს შეუვსებელს დატოვებს და Submit ღილაკს დააჭერს.
+
+html ში required ატრიბუტს აქვს ის დანიშნულება რომ როდესაც მომხმარებელი შესაყვან ველს ცარიელს ტოვებს მიუთითოს
+ამ ცარიელი გრაფის შევსებაზე წინაამღდეგ შემთხვევაში  submit-ზე დაჭერით მონაცემები არ გაიგზავნება-->
+
+<!--3) შექმენით სარეგისტრაციო ფორმა, რომელიც შეიცავს 'Username', 'Email' და 'Password' ველებს. თითოეულ Input-ს მიანიჭეთ შესაბამისი 'name' და 'required' ატრიბუტები. დაამატეთ Submit ღილაკი და გატესტეთ ფორმის მუშაობა.-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <label>username</label>
+        <input type="text" name="username" required>
+        <br>
+        <label>email</label>
+        <input type="email" name="email" required>
+        <br>
+        <label>pasword</label>
+        <input type="pasword" name="pasword" required>
+        <br>
+        <label>submit</label>
+        <input type="submit" name="submit" required>
+        
+    </form>
+</body>
+</html> 
+
+<!--4) შექმენით ფორმა, რომელიც შეიცავს 'Full Name', 'Age', 'Email' და 'Phone Number' ველებს. მხოლოდ 'Full Name' და 'Email' ველებს მიანიჭეთ 'required' ატრიბუტი. ახსენით, რა განსხვავებაა სავალდებულო და არასავალდებულო ველებს შორის.
+
+სავლდებულო და არასავალდებულო ველებს შორის ის განხვავებაა რომ რომელსაც required ატრიბუტი არ აქვს  იმ მონაცემის შეყვანა 
+აუცილებელი არ არის და შეგვიძლია ცარიელი დავტოვოთ-->
+
+
+<!--5) შექმენით ფორმა, რომელშიც მომხმარებელი Radio Button-ების გამოყენებით აირჩევს სქესს, ხოლო Checkbox-ის გამოყენებით დაეთანხმება წესებსა და პირობებს. გამოიყენეთ 'name', 'value' და 'required' ატრიბუტები ისე, რომ მომხმარებელმა არჩევანის გაკეთებისა და პირობებზე დათანხმების გარეშე ფორმის გაგზავნა ვერ შეძლოს.-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <br>
+        <label>full_name</label>
+        <input type="text" name="full_name" required>
+        <br>
+        <label>age</label>
+        <input type="age" name="age">
+        <br>
+        <label>email</label>
+        <input type="email" name="email" required>
+        <br>
+        <label>phone number</label>
+        <input type="number" name="phone number">
+        <br>
+        <label>gender</label>
+        <br>
+        <label>male</label>
+        <input type="radio" name="gender" value="male" required>
+        <label>female</label>
+        <input type="radio" name="gender" value="female" required>
+        <br>
+        <label>checkbox</label>
+        <input type="checkbox" name="checkbox" required>
+        <br>
+        <label>submit</label>
+        <input type="submit" name="submit" required>
+
+    </form>
+</body>
+</html> 
+
+
+

@@ -1,0 +1,39 @@
+<!--1) შექმენით ჰაკათონის სარეგისტრაციო გვერდზე, რომელზეც დაამატეთ სურათსაც, სათაურსაც და მისცემთ ოფიციალურ სახეს. ფორმაში უნდა იყოს კითხვები ყავს თუ არა მონაწილეს უკვე გუნდი, რამდენ წევრიანი, აქვს თუ არა გამოცდილება და მსგავსი შეკითხვები. მინიუმ იყოს 6 input. ყველას უნდა ქონდეს label, for, id ატრიბუტების საშვალებით დააკვშირეთ და name, value ატრუტებიც აუცილებელია-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img src="goa.jpg" width="400" height="400">
+    <h1>ჰაკათონი</h1>
+
+    <form>
+        <label for="first name">first name</label>
+        <input type="text"  id="first name" name="text" requiered>
+        <br>
+        <label for="last name">last name</label>
+        <input type="text" id="last name" name="text" required>
+        <br>
+        <label for="age">age</label>
+        <input type="age" id="age" name="age" required>
+        <br>
+        <label>რამდენ წევრიანი?</label>
+        <input type="number"  id="number" name="number" required>
+        <br>
+        <label>გაქვს რაიმე გმოცდილება?</label>
+        <input type="radio" id="radio" name="experienc" required>yes
+        <input type="radio" id="radio" name="experienc" required>no
+        <br>
+        <label>checkbox</label>
+        <input type="checkbox" id="checkbox" name="checkbox" required>
+        <br>
+        <label for="sibmit">submit</label>
+        <input type="submit" id="submit" name="submit" required>
+    </form>
+</body>
+</html>
